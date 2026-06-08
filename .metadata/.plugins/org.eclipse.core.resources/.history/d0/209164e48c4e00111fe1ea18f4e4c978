@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML입니다~~~</title>
+</head>
+<body>
+	<h1>홈페이지~~~~~</h1>
+	
+	 <hr>
+	 
+	 <h2>회원가입</h2>
+	 
+	 <h3></h3>
+	 
+	 <pre>
+	 	
+	 </pre>
+	 
+	 <a href="http://localhost:8088/first/views/request_get.html">로그인~~~</a>
+	 <a href="views/request_get.html">두번째 방법</a>
+	 
+	 <a href="http://localhost:8088/first/views/request_post.html">비밀번호~~~</a>
+	 
+	 
+	 <!-- 
+	 	오늘 수업시간에 활용했던 request_get.html파일을 참고해서
+	 	새롭게 html 밒 a태그를 만들고
+	 	사용자에게 form태그와 input요소를 이용해서 값을 10개(다양한 형태의) 입력받은후
+	 	서블릿을 새로 만들고 콘솔창에 요청시 전달값을 출력해보기
+	  -->
+	  
+	  
+	  
+	  
+</body>
+</html>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE configuration
+  PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-config.dtd">
+
+ <configuration>
+ 
+ 	<settings>
+ 		<setting name="mapUnderscoreToCamelCase" value="true"/>
+ 		<setting name="jdbcTypeForNull" value="NULL" />
+ 	</settings>
+ 
+ 	<typeAliases>
+ 		<typeAlias type="com.kh.web.member.model.dto.MemberDto" alias="member"/>
+ 		<typeAlias type="com.kh.web.board.model.dto.BoardDto" alias="board"/>
+ 	</typeAliases>
+ 
+ 
+ 	<environments default="deployment">
+ 		<environment id="deployment">
+ 		
+ 			<transactionManager type="JDBC" />
+ 		
+ 			<dataSource type="POOLED">
+ 						<property name ="driver" value="oracle.jdbc.driver.OracleDriver"/>
+ 						<property name="url" value="jdbc:oracle:thin:@127.0.0.1:1521:XE"/>
+ 						<property name="username" value="C##MB"/>
+ 						<property name="password" value="MB"/>
+ 			</dataSource>
+ 		
+ 		</environment>	
+ 	</environments>
+ 
+ <mappers>
+ 	<mapper resource = "/mapper/member-mapper.xml" />
+ 	<mapper resource = "/mapper/board-mapper.xml" />
+ </mappers>
+ 
+ 
+</configuration>

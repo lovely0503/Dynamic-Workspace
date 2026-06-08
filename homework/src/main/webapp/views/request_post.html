@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	ul{
+		list-style : none;
+		line-height : 200%;
+	}
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    linear-gradient(135deg,#141e30,#243b55);
+}
+
+.container{
+
+    width:400px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.3);
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    color:#243b55;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    margin-bottom:20px;
+}
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#f1f1f1;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+input:focus{
+
+    outline:none;
+
+    background:#e3f2fd;
+
+    box-shadow:
+    0 0 10px #64b5f6;
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#243b55;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    background:#1565c0;
+
+    transform:scale(1.03);
+}
+
+
+</style>
+</head>
+<body>
+
+	<form method="post" action="http://localhost:8088/home/post.do">
+	<h1>회원가입~</h1>
+		<ul>
+			
+			<li>
+				아이디 : <input type = "text" name="userid"/>
+			</li>
+			<li>
+				비밀번호 : <input type="password" name="password"/>
+			</li>
+			<li>
+				이름 : <input type = "text" name="username"/>
+			</li>
+			<li>
+				<button type="submit">가입하기~~</button>
+			</li>
+		</ul>
+	
+	
+	</form>
+
+
+
+
+
+
+
+</body>
+</html>

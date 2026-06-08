@@ -1,0 +1,5 @@
+package com.kh.web.ajax.model.dto;
+
+public class ResponseDto {
+
+}

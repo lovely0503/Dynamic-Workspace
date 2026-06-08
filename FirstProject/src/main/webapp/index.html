@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML입니다~~~</title>
+</head>
+<body>
+	<h1>웰컴파일~</h1>
+	<!-- 
+		1)새 워크스페이스 생성후 이클립스로 열기
+		
+		2) 작업 환경 구성
+			2_1) 보여질 화면요소를 구성
+			
+			2_2)서버 실행환경 구성[Window - Preferences](Server - Runtime Enviroments)
+			이클립스 상에서 서버를 실행할수있도록 실행환경을 연동하는과정
+			Add 버튼 클릭 -> 설치한 ApacheTomcat과 동일한 버전을 선택 -> Next버튼 누르기
+			-> Browse버튼 클릭 -> 설치한 톰캣 폴더까지 이동(bin폴더가 보여야함) -> Finish버튼 클릭
+			
+			3)서버 생성하기[Servers]
+			
+				3_1)[Server] - [New] - [Server]
+				
+				3_2) 2_2번 작업을 하고 왔다면 기본적으로 Runtime이 잡혀있음
+				
+				3_3)Finish버튼 클릭
+				
+				3_4)서버 세팅하기(만들어진 서버를 더블클릭)
+				
+					3_4_1) 왼쪽 하단에 ServerOptions 탭이 있음 -> Serve Module Publishing 체크박스를 체크
+					=> 체크를 안하면 file upload / download 경로 지정이 운영체제 상 숨김폴더로 지정
+					
+					3_4_2) 포트번호 충돌을 방지하기 위해서 포트번호 재설정 -> 작업이 끝나면 반드시 저장
+					
+			4) Dynamic Web Project만들기 [Project Explorer - new]
+			
+				4_1) 프로젝트명 작성하기 - Next버튼 클릭
+			
+				4_2) default output folder 경로 재설정 :
+					src/main/webapp/WEB-INF/classes
+				=> classes 폴더 안에 컴파일이 끝난 .class파일이 들어감
+				WEB-INF안에 만들어두지 않으면 외부에서 접근이 가능하기 때문에 보안상 취약하다
+				-Next버튼 클릭
+			
+				4_3) Conetent root : 애플리케이션 고유한 별칭으로 만들어줌(기본값 : 프로젝트명)
+				재정의 해서 쓰는것이 일반적임 실제로 매우 자주 바뀜
+				=>하나의 서버로 여러개의 애플리케이션을 구동할수 있음
+				고유한 이름을 통해 애플리케이션에 요청을 보내는 경로로 사용할수있음
+			
+				Content Directory : 실제배포되는 폴더(서버에 올라가는 폴더)의 최상위 폴더명
+				=>건들지 않음
+				
+				Generate web.xml deployment dwscriptor ; 기본적으로 체크 X
+				=>현재 애플리케이션의 정보를 담는파일 => 나는 죽었다 꺠어나도 바꿀일없다 => 안만들어도 무방
+				Finish 버튼클릭
+	 -->
+	 
+	 <hr>
+	 
+	 <h2>Web 시작해보겠습니다</h2>
+	 
+	 <h3>*Servlet</h3>
+	 
+	 <pre>
+	 	서블릿이란?
+	 	
+	 	자바를 이용해서 웹을 만들기 위해 사용하는 기술
+	 	웹 서비스를 위한 자바"인터페이스/클래스"
+	 	
+	 	- 사용자의 요청을 받아서 처리하고 그에 해당하는 응답데이터를 만들어서
+	 	  다시 사용자에게 전송해주는 역할(당분간은 컨트롤러로 사용할예정)
+	 	  
+	 	- Java로 동적인 페이지를 구현할수있게 해주는 서버측 프로그램(명세)
+	 </pre>
+	 
+	 <a href="http://localhost:8088/first/views/request_get.html">GET방식으로 가야지~~</a>
+	 <a href="views/request_get.html">두번째 방법</a>
+	 
+	 <a href="http://localhost:8088/first/views/request_post.html">Post방식으로 가기~~</a>
+	 
+	 
+	 <!-- 
+	 	오늘 수업시간에 활용했던 request_get.html파일을 참고해서
+	 	새롭게 html 밒 a태그를 만들고
+	 	사용자에게 form태그와 input요소를 이용해서 값을 10개(다양한 형태의) 입력받은후
+	 	서블릿을 새로 만들고 콘솔창에 요청시 전달값을 출력해보기
+	  -->
+	  
+	  
+	  
+	  
+</body>
+</html>

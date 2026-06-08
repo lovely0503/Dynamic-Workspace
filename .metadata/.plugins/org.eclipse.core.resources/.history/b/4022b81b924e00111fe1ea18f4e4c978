@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HTML입니다~~~</title>
+</head>
+<body>
+	<h1>홈페이지~~~~~</h1>
+	
+	 <hr>
+	 
+	 <h2>회원가입</h2>
+	 
+	 <h3></h3>
+	 
+	 <pre>
+	 	
+	 </pre>
+	 
+	 <a href="http://localhost:8088/home/views/request_get.html">로그인~~~</a>
+	 <a href="views/request_get.html">두번째 방법</a>
+	 <a href="http://localhost:8088/home">회원가입</a>
+	 <a href="http://localhost:8088/home/views/request_post.html">비밀번호~~~</a>
+
+</body>
+</html>

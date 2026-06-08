@@ -1,0 +1,167 @@
+
+
+
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<title>CodeHub</title>
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    background:
+    linear-gradient(135deg,#141e30,#243b55);
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+
+    width:500px;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.1);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.3);
+
+    text-align:center;
+
+    animation:fade 1s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+    letter-spacing:3px;
+}
+
+h2{
+
+    margin-bottom:40px;
+
+    color:#e0e0e0;
+
+    font-weight:normal;
+}
+
+.menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.menu a{
+
+    text-decoration:none;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    background:white;
+
+    color:#243b55;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.menu a:hover{
+
+    transform:scale(1.05);
+
+    background:#64b5f6;
+
+    color:white;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.3);
+}
+
+.footer{
+
+    margin-top:30px;
+
+    font-size:14px;
+
+    color:#ccc;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>CodeHub</h1>
+
+    <h2>
+        홈페이지에 오신 것을 환영합니다
+    </h2>
+
+    <div class="menu">
+
+        <a href="views/request_get.html">
+            로그인
+        </a>
+
+        <a href="views/request_post.html">
+            회원가입
+        </a>
+
+        <a href="#">
+            비밀번호 찾기
+        </a>
+
+    </div>
+
+    <div class="footer">
+        JAVA Servlet Project
+    </div>
+
+</div>
+
+</body>
+</html>

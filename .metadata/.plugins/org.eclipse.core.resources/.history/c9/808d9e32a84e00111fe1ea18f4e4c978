@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	ul{
+		list-style : none;
+		line-height : 200%;
+	}
+</style>
+</head>
+<body>
+
+	<form method="get" action="http://localhost:8088/home/home.do">
+		<ul>
+			
+			<li>
+				아이디 : <input type = "text" name="userid"/>
+			</li>
+			<li>
+				비밀번호 : <input type="password" name="password"/>
+			</li>
+			<li>
+				이름 : <input type = "text" name="username"/>
+			</li>
+			<li>
+				<button type="submit">가입하기~~</button>
+			</li>
+		</ul>
+	
+	
+	</form>
+
+
+
+
+
+
+
+</body>
+</html>

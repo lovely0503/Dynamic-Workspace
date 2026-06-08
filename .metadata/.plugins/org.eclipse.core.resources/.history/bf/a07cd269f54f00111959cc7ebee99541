@@ -1,0 +1,5 @@
+package com.kh.web.board.model.dto;
+
+public class ImageResponse {
+
+}
